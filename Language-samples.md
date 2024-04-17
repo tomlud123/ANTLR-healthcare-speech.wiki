@@ -1,4 +1,8 @@
-Set of selected input commands. Note: trigger has to be added as prefix of every of those commands
+Set of selected input commands. Note: trigger has to be added as prefix of every of those commands. 
+
+Used chatGPT prompt:
+
+`how a command about [...] could be invoked by speech in medical domain? Give 10 examples. Try to follow the syntax "set note [note] finish note"`
 
 # Invalid commands
 ## 40 clearly invalid strings
@@ -108,7 +112,7 @@ Set of selected input commands. Note: trigger has to be added as prefix of every
 * Start engine
 
 # Valid commands
-## 20 u01-u04
+## 20x u01-u04
 * stop
 * stop frame
 * Freeze frame
@@ -129,7 +133,7 @@ Set of selected input commands. Note: trigger has to be added as prefix of every
 * turn it off
 * turn off
 * please turn on
-## 20 u09-u12
+## 20x u09-u12
 * start emergency
 * finish emergency
 * accept emergency
@@ -150,7 +154,7 @@ Set of selected input commands. Note: trigger has to be added as prefix of every
 * Cancel emergency mode
 * Leave crisis mode
 * accept catastrophe accident mode
-## 20 u13-u14
+## 20x u13-u14
 * show age
 * Display blood pressure
 * show patient records
@@ -169,14 +173,18 @@ Set of selected input commands. Note: trigger has to be added as prefix of every
 * Bring up the chemotherapy regimen recorded in the past six hours
 * Show the genetic testing results over the past 48 hours
 * Reveal the immunization history of the last 10 days
-## 6 u15
+## 10x u15
 * Set note: Patient presented with persistent cough and fever for the past week, finish note
 * Note: Upon examination, there was tenderness in the lower abdomen and a palpable mass
 * Record note: Patient's blood pressure was elevated at 160/90 mmHg during today's visit
 * Add note: Patient reports experiencing shortness of breath and chest pain upon exertion
 * Log note: Radiology report confirms the presence of a 3 cm mass in the left lung with possible metastasis, finish note
 * Start documentation: Chief complaint is abdominal pain, rated 7 out of 10, located in the lower right quadrant. Vital signs stable, temperature 37.2 degrees Celsius. Finish documentation
-## 9 u16-u17
+* Set note Patient presented with acute chest pain, vital signs stable, ECG shows sinus rhythm. Finish note
+* Set note Admitted for suspected appendicitis, abdominal pain started 12 hours ago, rebound tenderness present. Finish note
+* Set note Consulted for diabetic foot ulcer, wound size 2x2 cm, no signs of infection noted. Finish note
+* Set note Follow-up for hypertension, blood pressure readings consistently elevated despite medication adherence. Finish note
+## 10x u16-u17
 * Set medication regimen for patient John Doe: Begin with 10 milligrams of Lisinopril once daily, finish medication
 * Set medication protocol: Commence treatment with 500 milligrams of Metformin twice a day, finish medication
 * Start medication plan for Mrs. Smith: Begin with 20 milligrams of Atorvastatin every evening, finish medication
@@ -186,4 +194,25 @@ Set of selected input commands. Note: trigger has to be added as prefix of every
 * Set medication lisinopril 10 milligrams at 4 pm, finish medication
 * Set medication levothyroxine 50 micrograms once daily and omeprazole 20 milligrams once daily, finish medication
 * Set medication albuterol inhaler 2 puffs every 4 hours as needed, finish medication
-## 
+* Set medication lisinopril 10 milligrams and atorvastatin 20 milligrams at 11 o'clock, finish medication
+## 20x u18-u20
+* Change patient to John Smith
+* Switch patient to Mary Johnson
+* Update patient to Sarah Davis
+* Change patient to John Doe
+* Switch patient to Mary Smith
+* Switch to messages
+* Show messages view
+* Show messages
+* Display messages
+* Show me the messages
+* Start a new message: Inform Mrs. Smith about her upcoming appointment. Finish the message and send it to Mrs. Smith
+* Start message: Remind Mr. Johnson to take his medication as prescribed. Finish and send it to Mr. Johnson
+* Start new message: Note that Ms. Rodriguez's test results are ready for review. Finish message and send it to Ms. Rodriguez
+* Begin message: Advise Mr. Patel to schedule a follow-up consultation. Complete the message and send it to Mr. Patel
+* Start new message: Notify Dr. Lee about the patient's allergic reaction. Finish message and send it to Dr. Lee
+* Start a new message: Document the change in Mrs. Thompson's medication dosage. Finish the message and send it to Mrs. Thompson
+* Start message: Update Mr. Nguyen on his upcoming surgery details. Finish and send it to Mr. Nguyen
+* Begin new message: Record Ms. Garcia's recent symptoms for review. Complete the message and send it to Ms. Garcia
+* Start message: Inform Dr. Patel about the patient's discharge instructions. Finish and send it to Dr. Patel
+* Start a new message: Notify Mrs. Kim about her laboratory test scheduling. Finish the message and send it to Mrs. Kim
