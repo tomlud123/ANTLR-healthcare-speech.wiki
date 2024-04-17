@@ -2,7 +2,7 @@ Here are included input commands for evaluation purposes. They represent input w
 
 One of used chatGPT prompts:
 
-`how a command about [...] could be invoked by speech in medical domain? Give 10 examples. Try to follow the syntax "set note [note] finish note"`
+`how a command about protocolising a note could be invoked by speech in medical domain? Give 10 examples. Try to follow the syntax "set note [note] finish note"`
 
 # Invalid commands
 ## 40 clearly invalid strings
