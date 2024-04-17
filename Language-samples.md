@@ -1,6 +1,6 @@
 Here are included input commands for evaluation purposes. They represent input which could occur in practical use. Note: trigger has to be added as prefix of every of those commands. 
 
-Generated with this chatGPT prompt:
+Generated mainly with this chatGPT prompt:
 
 `how a command about [...] could be invoked by speech in medical domain? Give 10 examples. Try to follow the syntax "set note [note] finish note"`
 
