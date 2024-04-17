@@ -1,4 +1,4 @@
-Note: trigger has to be added as prefix of every of those commands
+Set of selected input commands. Note: trigger has to be added as prefix of every of those commands
 
 # Invalid commands
 ## 40 clearly invalid strings
@@ -108,9 +108,82 @@ Note: trigger has to be added as prefix of every of those commands
 * Start engine
 
 # Valid commands
-## 2 u01
+## 20 u01-u04
 * stop
 * stop frame
-## 2 u02
+* Freeze frame
+* Halt animation
+* Stop now frame
+* Stop frame
 * continue
 * continue frame
+* Continue frame, start now
+* continue 
+* turn on
+* Activate display
+* Display on
+* Turn on the display
+* turn the display on
+* Turn off display
+* disable the screen
+* turn it off
+* turn off
+* please turn on
+## 20 u09-u12
+* start emergency
+* finish emergency
+* accept emergency
+* leave emergency mode
+* start the emergency
+* I need help! Start emergency
+* Emergency in the kitchen! Start emergency
+* Code red, initiate immediately
+* Begin emergency
+* Trigger emergency situation
+* Deactivate emergency mode
+* Disable emergency mode
+* Stop emergency
+* Terminate the emergency
+* accept emergency mode
+* leave the emergency mode now
+* leave emergency
+* Cancel emergency mode
+* Leave crisis mode
+* accept catastrophe accident mode
+## 20 u13-u14
+* show age
+* Display blood pressure
+* show patient records
+* show medical charts
+* Show vital signs
+* Display diagnostic information
+* Show medication history
+* Illustrate the insights
+* Illustrate the patient's medical history
+* Show the MRI scan results
+* Present the blood test findings for the last month
+* Bring up the medication history of the past week
+* Exhibit the surgical procedure details from the last three days
+* Demonstrate the pathology reports for the last 24 hours
+* Show the vaccination records of last 2 months
+* Bring up the chemotherapy regimen recorded in the past six hours
+* Show the genetic testing results over the past 48 hours
+* Reveal the immunization history of the last 10 days
+## 6 u15
+* Set note: Patient presented with persistent cough and fever for the past week, finish note
+* Note: Upon examination, there was tenderness in the lower abdomen and a palpable mass
+* Record note: Patient's blood pressure was elevated at 160/90 mmHg during today's visit
+* Add note: Patient reports experiencing shortness of breath and chest pain upon exertion
+* Log note: Radiology report confirms the presence of a 3 cm mass in the left lung with possible metastasis, finish note
+* Start documentation: Chief complaint is abdominal pain, rated 7 out of 10, located in the lower right quadrant. Vital signs stable, temperature 37.2 degrees Celsius. Finish documentation
+## 9 u16-u17
+* Set medication regimen for patient John Doe: Begin with 10 milligrams of Lisinopril once daily, finish medication
+* Set medication protocol: Commence treatment with 500 milligrams of Metformin twice a day, finish medication
+* Start medication plan for Mrs. Smith: Begin with 20 milligrams of Atorvastatin every evening, finish medication
+* Activate drug regimen for Mr. Johnson: Start with 50 micrograms of Levothyroxine in the morning
+* Start medication aspirin 100 milligrams and clopidogrel 75 milligrams, finish medication
+* Set medication metformin 500 milligrams at 10 am, finish medication
+* Set medication lisinopril 10 milligrams at 4 pm, finish medication
+* Set medication levothyroxine 50 micrograms once daily and omeprazole 20 milligrams once daily, finish medication
+* Set medication albuterol inhaler 2 puffs every 4 hours as needed, finish medication
+## 
