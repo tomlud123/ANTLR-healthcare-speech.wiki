@@ -1,4 +1,4 @@
-Following content represents the desired format of the langauge recognition output and has been specified by the research team on a private repository.
+Following content represents the initially desired format of the language recognition output and has been specified by the research team on a private repository.
 
 
 
