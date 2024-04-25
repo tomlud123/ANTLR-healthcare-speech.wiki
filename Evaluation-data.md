@@ -93,7 +93,6 @@ Output:
 
 Input: !@#$%^&*()_
 
-line 1:11 token recognition error at: '_'
 Provided input doesn't match the grammar
 Output:
 {}
