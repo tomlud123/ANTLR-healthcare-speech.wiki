@@ -1383,3 +1383,600 @@ Output:
     "to": "Mrs Kim",
     "content": "notify mrs kim about her laboratory test scheduling"
 }
+
+
+# BERT for sequence classifier solution output
+
+(base) PS C:\ws\BertDemo> python.exe .\eval.py
+Input: RandomString12345
+
+invalid
+Input: xy#&@!2345G#$
+
+invalid
+Input: {unintelligible mumble}
+
+invalid
+Input: Test, test, this is a test
+
+invalid
+Input: [inaudible sounds]
+
+invalid
+Input: Lorem Ipsum sit amet
+
+invalid
+Input: What is the thing?
+
+invalid
+Input: asdkfjwenvn
+
+invalid
+Input: 😀😂👍
+
+invalid
+Input: null
+
+invalid
+Input: {"data": "value"}
+
+invalid
+Input: /restart
+
+invalid
+Input: if x then y
+
+invalid
+Input: just keep talking about nothing in particular and see where it goes, maybe to the store or just around the corner or possibly nowhere at all
+
+invalid
+Input: 12345abcdef
+
+invalid
+Input: !@#$%^&*()_
+
+invalid
+Input: murmuring under breath
+
+invalid
+Input: Is this thing on?
+
+invalid
+Input: noise noise noise
+
+u09
+Input: dolor sit amet consectetur
+
+invalid
+Input: Who said that?
+
+invalid
+Input: qwertyuiop
+
+invalid
+Input: 🚀🌟🎉
+
+invalid
+Input: undefined
+
+invalid
+Input: {"error": "not found"}
+
+usage: main.py [-h] input_string
+main.py: error: unrecognized arguments: found}
+Input: /help
+
+invalid
+Input: while true do nothing
+
+invalid
+Input: wandering through thoughts without a clear destination
+
+invalid
+Input: Blue over green
+
+invalid
+Input: Fish swims south
+
+invalid
+Input: Shiny object on the horizon
+
+invalid
+Input: Never there when you call
+
+invalid
+Input: zero division error
+
+invalid
+Input: redirect output
+
+u03
+Input: ?
+
+invalid
+Input: {user: 'anonymous'}
+
+invalid
+Input: execute order 66
+
+invalid
+Input: recursive loop initiated
+
+u02
+Input: A quick brown fox
+
+invalid
+Input: Work on it, you know what I mean
+
+invalid
+Input: Get the stuff for patient
+
+invalid
+Input: Help with the, uh, problem
+
+invalid
+Input: Do the usual for subject
+
+invalid
+Input: Get that thing
+
+invalid
+Input: Check the thing, we need the stuff
+
+invalid
+Input: Do the needful and proceed with the medical thing for patient Victor Stone
+
+invalid
+Input: Check the medical thing
+
+invalid
+Input: Proceed with the thing and do the usual check
+
+invalid
+Input: Proceed with the medical
+
+invalid
+Input: Continue with the thing for patient Bruce Wayne
+
+invalid
+Input: Do the needful for patient Peter Parker
+
+u15
+Input: Patient Stephen Strange needs the thing done
+
+invalid
+Input: Check that there
+
+invalid
+Input: Handle the usual stuff for the case
+
+invalid
+Input: Sort that usual thing out
+
+invalid
+Input: Deal with that thing for patient
+
+invalid
+Input: Handle what’s required
+
+invalid
+Input: Do something about it
+
+invalid
+Input: Do what's necessary, you know
+
+invalid
+Input: Deal with whatever comes up
+
+invalid
+Input: Figure out the stuff for him
+
+invalid
+Input: Handle the thing you know
+
+invalid
+Input: Look into whatever that is
+
+invalid
+Input: Address whatever you think it is
+
+invalid
+Input: I don't know what to do
+
+invalid
+Input: Organize the usual, you know
+
+invalid
+Input: Evaluate that certain thing
+
+invalid
+Input: Adjust what needs fixing
+
+invalid
+Input: Finish up with the usual, maybe
+
+invalid
+Input: Adjust the thermostat to 22 degrees
+
+invalid
+Input: Water the plants in the office
+
+invalid
+Input: Update the website banner
+
+invalid
+Input: Check the stock market trends
+
+invalid
+Input: Book a flight to Tokyo
+
+invalid
+Input: Organize the quarterly sales data
+
+invalid
+Input: Send the monthly newsletter
+
+invalid
+Input: Review the new software update
+
+invalid
+Input: Configure the network settings
+
+invalid
+Input: Archive old project files
+
+invalid
+Input: Evaluate the efficiency of solar panels in low-light conditions
+
+invalid
+Input: Plan a corporate retreat for next summer
+
+invalid
+Input: Launch a social media campaign for the new clothing line
+
+invalid
+Input: Compile a list of potential investors for the new venture
+
+invalid
+Input: Update the privacy policy on the website
+
+invalid
+Input: Organize a workshop on digital photography techniques
+
+invalid
+Input: Optimize the supply chain for faster delivery times
+
+invalid
+Input: Negotiate a new lease agreement for the office space
+
+invalid
+Input: Lock the front door
+
+invalid
+Input: Conduct a survey on consumer preferences for electronic goods
+
+invalid
+Input: Restore the vintage car collection
+
+invalid
+Input: Draft a proposal for urban green spaces
+
+invalid
+Input: Turn on the coffee machine
+
+invalid
+Input: Increase the volume
+
+invalid
+Input: Start the dishwasher
+
+invalid
+Input: Open the garage door
+
+invalid
+Input: Dim the lights
+
+invalid
+Input: Reset the router
+
+invalid
+Input: Print the document
+
+invalid
+Input: Start engine
+
+invalid
+Input: stop
+
+u01
+Input: stop frame
+
+u01
+Input: Freeze frame
+
+u01
+Input: Halt animation
+
+u01
+Input: Stop now frame
+
+u01
+Input: Stop frame
+
+u01
+Input: continue
+
+u02
+Input: continue frame
+
+u02
+Input: Continue frame, start now
+
+u02
+Input: continue
+
+u02
+Input: turn on
+
+u04
+Input: Activate display
+
+u04
+Input: Display on
+
+u04
+Input: Turn on the display
+
+u04
+Input: turn the display on
+
+u04
+Input: Turn off display
+
+u03
+Input: disable the screen
+
+u03
+Input: turn it off
+
+u03
+Input: turn off
+
+u03
+Input: please turn on
+
+u04
+Input: start emergency
+
+u09
+Input: finish emergency
+
+u10
+Input: accept emergency
+
+u11
+Input: leave emergency mode
+
+u12
+Input: start the emergency
+
+u09
+Input: I need help! Start emergency
+
+u09
+Input: Emergency in the kitchen! Start emergency
+
+u09
+Input: Code red, initiate immediately
+
+u09
+Input: Begin emergency
+
+u09
+Input: Trigger emergency situation
+
+u09
+Input: Deactivate emergency mode
+
+u10
+Input: Disable emergency mode
+
+u10
+Input: Stop emergency
+
+u10
+Input: Terminate the emergency
+
+u10
+Input: accept emergency mode
+
+u11
+Input: leave the emergency mode now
+
+u12
+Input: leave emergency
+
+u12
+Input: Cancel emergency mode
+
+u10
+Input: Leave crisis mode
+
+u12
+Input: accept catastrophe accident mode
+
+u11
+Input: show age
+
+u14
+Input: Display blood pressure
+
+u14
+Input: show patient records
+
+u14
+Input: show medical charts
+
+u14
+Input: Show vital signs
+
+u14
+Input: Display diagnostic information
+
+u14
+Input: Show medication history
+
+u14
+Input: Illustrate the insights
+
+u14
+Input: Illustrate the patient's medical history
+
+u14
+Input: Show the MRI scan results
+
+u14
+Input: Present the blood test findings for the last month
+
+u14
+Input: Bring up the medication history of the past week
+
+u13
+Input: Exhibit the surgical procedure details from the last three days
+
+u13
+Input: Demonstrate the pathology reports for the last 24 hours
+
+u14
+Input: Show the vaccination records of last 2 months
+
+u13
+Input: Bring up the chemotherapy regimen recorded in the past six hours
+
+u13
+Input: Show the genetic testing results over the past 48 hours
+
+u14
+Input: Reveal the immunization history of the last 10 days
+
+u13
+Input: Set note: Patient presented with persistent cough and fever for the past week, finish note
+
+u15
+Input: Note: Upon examination, there was tenderness in the lower abdomen and a palpable mass
+
+u15
+Input: Record note: Patient's blood pressure was elevated at 160/90 mmHg during today's visit
+
+u13
+Input: Add note: Patient reports experiencing shortness of breath and chest pain upon exertion
+
+u15
+Input: Log note: Radiology report confirms the presence of a 3 cm mass in the left lung with possible metastasis, finish note
+
+u15
+Input: Start documentation: Chief complaint is abdominal pain, rated 7 out of 10, located in the lower right quadrant. Vital signs stable, temperature 37.2 degrees Celsius. Finish documentation
+
+u15
+Input: Set note Patient presented with acute chest pain, vital signs stable, ECG shows sinus rhythm. Finish note
+
+u15
+Input: Set note Admitted for suspected appendicitis, abdominal pain started 12 hours ago, rebound tenderness present. Finish note
+
+u15
+Input: Set note Consulted for diabetic foot ulcer, wound size 2x2 cm, no signs of infection noted. Finish note
+
+u15
+Input: Set note Follow-up for hypertension, blood pressure readings consistently elevated despite medication adherence. Finish note
+
+u15
+Input: Set medication regimen for patient John Doe: Begin with 10 milligrams of Lisinopril once daily, finish medication
+
+u16
+Input: Set medication protocol: Commence treatment with 500 milligrams of Metformin twice a day, finish medication
+
+u16
+Input: Start medication plan for Mrs. Smith: Begin with 20 milligrams of Atorvastatin every evening, finish medication
+
+u16
+Input: Activate drug regimen for Mr. Johnson: Start with 50 micrograms of Levothyroxine in the morning
+
+u16
+Input: Start medication aspirin 100 milligrams and clopidogrel 75 milligrams, finish medication
+
+u16
+Input: Set medication metformin 500 milligrams at 10 am, finish medication
+
+u17
+Input: Set medication lisinopril 10 milligrams at 4 pm, finish medication
+
+u17
+Input: Set medication levothyroxine 50 micrograms once daily and omeprazole 20 milligrams once daily, finish medication
+
+u16
+Input: Set medication albuterol inhaler 2 puffs every 4 hours as needed, finish medication
+
+u16
+Input: Set medication lisinopril 10 milligrams and atorvastatin 20 milligrams at 11 o'clock, finish medication
+
+u17
+Input: Change patient to John Smith
+
+u18
+Input: Switch patient to Mary Johnson
+
+u18
+Input: Update patient to Sarah Davis
+
+u18
+Input: Change patient to John Doe
+
+u18
+Input: Switch patient to Mary Smith
+
+u18
+Input: Switch to messages
+
+u19
+Input: Show messages view
+
+u14
+Input: Show messages
+
+u14
+Input: Display messages
+
+u04
+Input: Show me the messages
+
+u14
+Input: Start a new message: Inform Mrs. Smith about her upcoming appointment. Finish the message and send it to Mrs. Smith
+
+u20
+Input: Start message: Remind Mr. Johnson to take his medication as prescribed. Finish and send it to Mr. Johnson
+
+u20
+Input: Start new message: Note that Ms. Rodriguez's test results are ready for review. Finish message and send it to Ms. Rodriguez
+
+u20
+Input: Begin message: Advise Mr. Patel to schedule a follow-up consultation. Complete the message and send it to Mr. Patel
+
+u20
+Input: Start new message: Notify Dr. Lee about the patient's allergic reaction. Finish message and send it to Dr. Lee
+
+u20
+Input: Start a new message: Document the change in Mrs. Thompson's medication dosage. Finish the message and send it to Mrs. Thompson
+
+u20
+Input: Start message: Update Mr. Nguyen on his upcoming surgery details. Finish and send it to Mr. Nguyen
+
+u20
+Input: Begin new message: Record Ms. Garcia's recent symptoms for review. Complete the message and send it to Ms. Garcia
+
+u20
+Input: Start message: Inform Dr. Patel about the patient's discharge instructions. Finish and send it to Dr. Patel
+
+u20
+Input: Start a new message: Notify Mrs. Kim about her laboratory test scheduling. Finish the message and send it to Mrs. Kim
+
+u20
