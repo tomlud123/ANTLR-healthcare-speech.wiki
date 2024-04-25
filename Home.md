@@ -5,3 +5,5 @@ This project involves implementations related to an academic project. This wiki 
 [[Language samples]]
 
 [[File descriptions]]
+
+[[Training data for BERT]]
