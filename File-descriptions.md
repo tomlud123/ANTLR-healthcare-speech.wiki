@@ -1,6 +1,7 @@
 File descriptions (state: April 23, 2024)
 * sandbox - folder with experimental or archive files
 * gen - folder with compiled grammar files
+* evaluation - folder with tools for evaluation
 * MedicalSmartGlassesParser.g4 - main grammar
 * MedicalSmartGlassesLexer.g4 - lexer grammar
 * metaGrammar.g4 - meta grammar (grammar of predefined format grammars)
