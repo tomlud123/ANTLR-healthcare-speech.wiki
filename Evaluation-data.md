@@ -235,6 +235,12 @@ Provided input doesn't match the grammar
 Output:
 {}
 
+Input: none
+
+Provided input doesn't match the grammar
+Output:
+{}
+
 Input: Work on it, you know what I mean
 
 Provided input doesn't match the grammar
@@ -1502,6 +1508,9 @@ Input: recursive loop initiated
 
 u02
 Input: A quick brown fox
+
+invalid
+Input: none
 
 invalid
 Input: Work on it, you know what I mean
