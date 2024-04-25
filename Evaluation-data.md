@@ -1462,8 +1462,7 @@ Input: undefined
 invalid
 Input: {"error": "not found"}
 
-usage: main.py [-h] input_string
-main.py: error: unrecognized arguments: found}
+invalid
 Input: /help
 
 invalid
