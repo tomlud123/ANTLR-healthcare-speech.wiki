@@ -6,6 +6,6 @@ This project involves implementations related to an academic project. This wiki 
 
 [[Language samples]]
 
-[[Evaluation data]]
+[[Evaluation output|Evaluation data]]
 
 [[Training data for BERT]]
