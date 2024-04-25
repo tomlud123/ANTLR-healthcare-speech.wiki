@@ -1383,10 +1383,10 @@ Output:
     "to": "Mrs Kim",
     "content": "notify mrs kim about her laboratory test scheduling"
 }
-
+```
 
 # BERT for sequence classifier solution output
-
+```
 (base) PS C:\ws\BertDemo> python.exe .\eval.py
 Input: RandomString12345
 
@@ -1980,3 +1980,4 @@ u20
 Input: Start a new message: Notify Mrs. Kim about her laboratory test scheduling. Finish the message and send it to Mrs. Kim
 
 u20
+```
