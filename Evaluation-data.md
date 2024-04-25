@@ -1,6 +1,6 @@
 # Grammar solution output
 
-(base) PS C:\ws\ANTLR healthcare speech\evaluation> python.exe .\eval.py
+PS C:\ws\ANTLR healthcare speech\evaluation> python.exe .\eval.py
 Input: RandomString12345
 
 Provided input doesn't match the grammar
@@ -697,9 +697,12 @@ Output:
 
 Input: Turn on the display
 
-Provided input doesn't match the grammar
+Parse tree: (command ok glasses  (glasses_command (switch (u04 turn on display))) <EOF>)
 Output:
-{}
+{
+    "type": "GLASSES_COMMAND",
+    "content": "TURN_ON"
+}
 
 Input: turn the display on
 
@@ -739,9 +742,12 @@ Output:
 
 Input: please turn on
 
-Provided input doesn't match the grammar
+Parse tree: (command ok glasses  (glasses_command (switch (u04 turn on))) <EOF>)
 Output:
-{}
+{
+    "type": "GLASSES_COMMAND",
+    "content": "TURN_ON"
+}
 
 Input: start emergency
 
@@ -781,9 +787,12 @@ Output:
 
 Input: start the emergency
 
-Provided input doesn't match the grammar
+Parse tree: (command ok glasses  (glasses_command (emergency (emergency_launch (u09 start emergency)))) <EOF>)
 Output:
-{}
+{
+    "type": "GLASSES_COMMAND",
+    "content": "START_EMERGENCY"
+}
 
 Input: I need help! Start emergency
 
@@ -952,20 +961,20 @@ Output:
 
 Input: Show the MRI scan results
 
-Parse tree: (command ok glasses  (request_data (u14 show (data the mri scan results))) <EOF>)
+Parse tree: (command ok glasses  (request_data (u14 show (data mri scan results))) <EOF>)
 Output:
 {
     "type": "REQUEST_DATA",
-    "content": "the mri scan results"
+    "content": "mri scan results"
 }
 
 Input: Present the blood test findings for the last month
 
-Parse tree: (command ok glasses  (request_data (u14 present (data the blood test findings for the last month))) <EOF>)
+Parse tree: (command ok glasses  (request_data (u14 present (data blood test findings for last month))) <EOF>)
 Output:
 {
     "type": "REQUEST_DATA",
-    "content": "the blood test findings for the last month"
+    "content": "blood test findings for last month"
 }
 
 Input: Bring up the medication history of the past week
@@ -988,11 +997,11 @@ Output:
 
 Input: Show the vaccination records of last 2 months
 
-Parse tree: (command ok glasses  (request_data (u14 show (data the vaccination records of last 2 months))) <EOF>)
+Parse tree: (command ok glasses  (request_data (u14 show (data vaccination records of last 2 months))) <EOF>)
 Output:
 {
     "type": "REQUEST_DATA",
-    "content": "the vaccination records of last 2 months"
+    "content": "vaccination records of last 2 months"
 }
 
 Input: Bring up the chemotherapy regimen recorded in the past six hours
@@ -1003,11 +1012,11 @@ Output:
 
 Input: Show the genetic testing results over the past 48 hours
 
-Parse tree: (command ok glasses  (request_data (u14 show (data the genetic testing results over the past 48 hours))) <EOF>)
+Parse tree: (command ok glasses  (request_data (u14 show (data genetic testing results over past 48 hours))) <EOF>)
 Output:
 {
     "type": "REQUEST_DATA",
-    "content": "the genetic testing results over the past 48 hours"
+    "content": "genetic testing results over past 48 hours"
 }
 
 Input: Reveal the immunization history of the last 10 days
@@ -1018,11 +1027,11 @@ Output:
 
 Input: Set note: Patient presented with persistent cough and fever for the past week, finish note
 
-Parse tree: (command ok glasses  (protocol (u15 set note (note patient presented with persistent cough and fever for the past week) finish note)) <EOF>)
+Parse tree: (command ok glasses  (protocol (u15 set note (note patient presented with persistent cough and fever for past week) finish note)) <EOF>)
 Output:
 {
     "type": "PROTOCOL",
-    "content": "patient presented with persistent cough and fever for the past week"
+    "content": "patient presented with persistent cough and fever for past week"
 }
 
 Input: Note: Upon examination, there was tenderness in the lower abdomen and a palpable mass
@@ -1051,11 +1060,11 @@ Output:
 
 Input: Start documentation: Chief complaint is abdominal pain, rated 7 out of 10, located in the lower right quadrant. Vital signs stable, temperature 37.2 degrees Celsius. Finish documentation
 
-Parse tree: (command ok glasses  (protocol (u15 start documentation (note chief complaint is abdominal pain rated 7 out of 10 located in the lower right quadrant vital signs stable temperature 372 degrees celsius) finish documentation)) <EOF>)
+Parse tree: (command ok glasses  (protocol (u15 start documentation (note chief complaint is abdominal pain rated 7 out of 10 located in lower right quadrant vital signs stable temperature 372 degrees celsius) finish documentation)) <EOF>)
 Output:
 {
     "type": "PROTOCOL",
-    "content": "chief complaint is abdominal pain rated 7 out of 10 located in the lower right quadrant vital signs stable temperature 372 degrees celsius"
+    "content": "chief complaint is abdominal pain rated 7 out of 10 located in lower right quadrant vital signs stable temperature 372 degrees celsius"
 }
 
 Input: Set note Patient presented with acute chest pain, vital signs stable, ECG shows sinus rhythm. Finish note
@@ -1288,18 +1297,22 @@ Output:
 
 Input: Show me the messages
 
-Parse tree: (command ok glasses  (request_data (u14 show (data me the messages))) <EOF>)
+Parse tree: (command ok glasses  (request_data (u14 show (data me messages))) <EOF>)
 Output:
 {
     "type": "REQUEST_DATA",
-    "content": "me the messages"
+    "content": "me messages"
 }
 
 Input: Start a new message: Inform Mrs. Smith about her upcoming appointment. Finish the message and send it to Mrs. Smith
 
-Provided input doesn't match the grammar
+Parse tree: (command ok glasses  (message (u20 start new message (note inform mrs smith about her upcoming appointment) finish message and send it to (patient_name mrs smith))) <EOF>)
 Output:
-{}
+{
+    "type": "MESSAGE",
+    "to": "Mrs Smith",
+    "content": "inform mrs smith about her upcoming appointment"
+}
 
 Input: Start message: Remind Mr. Johnson to take his medication as prescribed. Finish and send it to Mr. Johnson
 
@@ -1325,19 +1338,23 @@ Output:
 
 Input: Start new message: Notify Dr. Lee about the patient's allergic reaction. Finish message and send it to Dr. Lee
 
-Parse tree: (command ok glasses  (message (u20 start new message (note notify dr lee about the patients allergic reaction) finish message and send it to (patient_name dr lee))) <EOF>)
+Parse tree: (command ok glasses  (message (u20 start new message (note notify dr lee about patients allergic reaction) finish message and send it to (patient_name dr lee))) <EOF>)
 Output:
 {
     "type": "MESSAGE",
     "to": "Dr Lee",
-    "content": "notify dr lee about the patients allergic reaction"
+    "content": "notify dr lee about patients allergic reaction"
 }
 
 Input: Start a new message: Document the change in Mrs. Thompson's medication dosage. Finish the message and send it to Mrs. Thompson
 
-Provided input doesn't match the grammar
+Parse tree: (command ok glasses  (message (u20 start new message (note document change in mrs thompsons medication dosage) finish message and send it to (patient_name mrs thompson))) <EOF>)
 Output:
-{}
+{
+    "type": "MESSAGE",
+    "to": "Mrs Thompson",
+    "content": "document change in mrs thompsons medication dosage"
+}
 
 Input: Start message: Update Mr. Nguyen on his upcoming surgery details. Finish and send it to Mr. Nguyen
 
@@ -1359,6 +1376,10 @@ Output:
 
 Input: Start a new message: Notify Mrs. Kim about her laboratory test scheduling. Finish the message and send it to Mrs. Kim
 
-Provided input doesn't match the grammar
+Parse tree: (command ok glasses  (message (u20 start new message (note notify mrs kim about her laboratory test scheduling) finish message and send it to (patient_name mrs kim))) <EOF>)
 Output:
-{}
+{
+    "type": "MESSAGE",
+    "to": "Mrs Kim",
+    "content": "notify mrs kim about her laboratory test scheduling"
+}
